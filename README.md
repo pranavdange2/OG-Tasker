@@ -88,4 +88,4 @@ Built with Tailwind CSS breakpoints to ensure compatibility across devices.
 
 ## Acknowledgments
 
-* Team OG
+* Team OG.
